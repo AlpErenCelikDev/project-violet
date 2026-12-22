@@ -24,4 +24,4 @@ This repository contains the official website only. To preview it locally, open 
 
 ---
 
-[contact@project-violet.com](mailto:contact@project-violet.com) · [Lisans / License](LICENSE) · 
+[contact@project-violet.com](mailto:contact@project-violet.com) · [Lisans / License](LICENSE) · © 2026 Project Violet
