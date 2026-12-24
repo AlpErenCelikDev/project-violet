@@ -777,3 +777,36 @@ body.buyutec-acik { overflow: hidden; }
     .buyutec-sahne iframe { width: 100%; }
     .buyutec-onceki, .buyutec-sonraki { top: auto; bottom: 16px; }
 }
+
+/* Ana sayfa – blogdaki bölüm işaretleri */
+.oyun-tanitimi { overflow-wrap: anywhere; }
+.oyun-tanitimi h1 { color: var(--renk-2-mor-acik); }
+.oyun-tanitimi p { margin: 0; line-height: 1.8; }
+.oyun-tanitimi p + p { margin-top: .85em; }
+.oyun-tanitimi section {
+    position: relative;
+    margin-left: 5px;
+    padding: 0 0 1.8em 1.65em;
+    border-left: 2px solid #c4b5fd40;
+}
+.oyun-tanitimi section:first-of-type { margin-top: 2em; }
+.oyun-tanitimi section:last-of-type { border-color: transparent; padding-bottom: 0; }
+.oyun-tanitimi h2 {
+    font: inherit;
+    font-weight: bold;
+    line-height: 1.8;
+    margin: 0 0 .7em;
+    color: var(--accent);
+}
+.oyun-tanitimi h2::before {
+    content: "";
+    position: absolute;
+    left: -6px;
+    top: calc(.9em - 5px);
+    width: 10px;
+    height: 10px;
+    background: var(--accent);
+}
+@media (max-width: 560px) {
+    .oyun-tanitimi section { padding-left: 1.05em; }
+}
