@@ -107,13 +107,24 @@ body {
     color: var(--metin-ana);
     
     background-color: var(--sayfa-arkaplan-rengi);
-    background-image: url('../images/arkaplan.png');
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
+    isolation: isolate;
     /* Footer için alt tarafa esneme payı */
     min-height: 100vh;
     overflow-x: hidden;
+}
+
+/* Tarayıcı çubuğu kayarken arka planın boyutu sabit kalsın. */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100lvh;
+    background: url('../images/arkaplan.png') center / cover no-repeat;
+    pointer-events: none;
+    z-index: -1;
 }
 
 /* ==========================================================
@@ -455,8 +466,7 @@ li { margin-bottom: 12px; }
    ========================================================== */
 @media screen and (max-width: 768px) {
     
-    body {
-        background-attachment: scroll;
+    body::before {
         background-position: top center;
     }
 
